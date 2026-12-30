@@ -7,9 +7,16 @@ const replyFeatureEnabled = false;
 const showChatFromStart = replyFeatureEnabled && false;
 
 /* ===== Teks pesan (untuk ayang) — versi akhir tahun 2026 ===== */
-const txtPesanAwal = `Ngga banyak kata yang bisa aku ungkapin buat kamu... cuma mau bilang makasih ya, Sayang, udah nemenin aku sepanjang 2026, dari momen biasa menjadi luar biasa karena ada kamu 🫣`;
-const txtPesanKedua = `<b>Di tahun 2027 nanti, aku cuma pengen satu hal sederhana:</b> semoga kita tetep bersama. Bukan cuma sekarang, tapi juga di hari-hari setelahnya 🫶<br><br>Oh yaa, aku mau kamu tau kalo aku bangga banget punya kamu sebagai ayang aku! 🫂`;
-const txtPesanAkhir = `Semoga di tahun yang akan datang banyak hal baru yang bikin kita bahagia. Aku pengen terus jalan bareng kamu, <i>because you are my favorite person, forever and always</i> 👀<br><br>Sekali lagi, <i>thank you for being mine</i>,<br><b>I'm lucky to have you</b>! 🫶🏻`;
+const txtPesanAwal = `Aku senang bisa berkenalan dengan kamu key, banyak sekali kenangan yang kita lalui bersama, mulai dari tawa dan canda, selalu support satu sama lain, dan saling menunjukan sifat sifat aslinya, mulai dari sifat lucu, tengil, dan sifat sifat lainya, aku juga minta maaf ya key kalo selama ini sifat aku bikin hati kamu kurang nyaman kalo ngobrol bersama Ariss, tapi aku akan terus memperbaiki diri sendiri dan menjadi pribadi yang lebih baik lagi buat kamu keyy 🤗🤗`;
+
+const txtPesanKedua = `<b>Di tahun 2027 nanti, aku cuma pengen satu hal sederhana: semoga kita tetep bisa bersama. Bukan cuma sekarang, tapi juga di hari-hari setelahnya 🫶 <br><br>
+Semoga Allah segera menyembuhkan segala Penyakit yang ada di dalam diri kamu yahh, serta diberikan kesehatan yang lebih baik lagi. Semoga kamu juga selalu istiqomah dalam menjalankan kegiatan apapun, dan terus menjadi wanita pribadi yang sholehah ya, aamiin🤲.
+<br><br>
+Makasih sudah selalu bertahan dan berproses sejauh ini—aku bangga banget punya kamu sebagai cewek aku! 🥰😘😉</b>
+<br><br>
+Ngga banyak kata yang bisa aku ungkapin buat kamu... cuma mau bilang makasih ya, Keycaa, udah nemenin aku selama 4 bulan ini,  dari momen biasa menjadi luar biasa karena ada kamu key, aku senang bisa mengenal wanita sholehah seperti kamu keyy 🤗🤗`;
+
+const txtPesanAkhir = `Semoga di tahun yang akan datang banyak hal baru yang bikin kita bahagia. Aku pengen selalu bersama kamu terus keyy, walaupun jarak kita terhalang Oleh Pulau, tapi itu bukan alasan yang membuat aku berhenti mengejar kamu Keycaaa, <br> <i>because you are my favorite person, forever and always</i> 👀<br><br>Sekali lagi, <i>thank you for being mine</i>,<br><b>I'm lucky to have you</b>! 🫶🏻`;
 
 const teksLoveU = `Happy New Year 2027!`;
 document.getElementById("subTeksLoveU").innerHTML = `thank you & i love you`;
@@ -42,7 +49,7 @@ if (musicNum !== "0") {
     linkmp3.src = musicUrls[musicNum];
   }
 }
-const repeatMusic = false;
+const repeatMusic = true;
 
 /* Isi dengan link mp3 milikmu. Kosongkan jika tidak ingin ada musik. */
 const AUDIO_URL = linkmp3.src || "";
@@ -200,7 +207,7 @@ function tampilGreeting() {
     greeting.classList.remove("show");
     greeting.classList.add("hide");
     setTimeout(tampilHal3, 550);
-  }, 4000);
+  }, 7000);
 }
 
 /* ===== Halaman 3 ===== */
@@ -453,12 +460,12 @@ function gimmickRomance() {
     else cv.remove();
   }
   requestAnimationFrame(gambar);
-  // tombol Balas muncul setelah love sign (dinonaktifkan di versi asli)
-  // document.querySelector('.tombol').style.cssText = 'transform:scale(1);opacity:1;';
+  document.querySelector(".tombol").style.cssText =
+    "transform:scale(1);opacity:1;";
 }
 
 /* ===== Balas via WhatsApp ===== */
 function balasWa() {
   const text = "Makasih yaa sayang! Aku juga bersyukur punya kamu 💗✨";
-  window.open("https://wa.me/?text=" + text);
+  window.open("https://wa.me/6283121921997?text=" + text);
 }
