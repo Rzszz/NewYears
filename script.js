@@ -189,7 +189,7 @@ function bukaAmplop() {
     document.getElementById("amplopWrapper").style.cssText =
       "transform:scale(0);opacity:0;transition:all .5s ease";
     setTimeout(tampilGreeting, 350);
-  }, 1600);
+  }, 2500);
 }
 
 /* ===== Greeting Akhir Tahun ===== */
@@ -466,6 +466,7 @@ function gimmickRomance() {
 
 /* ===== Balas via WhatsApp ===== */
 function balasWa() {
-  const text = "Makasih yaa sayang! Aku juga bersyukur punya kamu 💗✨";
+  const text =
+    "Makasih yaa cayankkkkkkk! Aku juga bersyukur sudah mengenal pangeran Ariss 💗✨";
   window.open("https://wa.me/6283121921997?text=" + text);
 }
